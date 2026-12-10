@@ -1,13 +1,13 @@
 """Generate the module's drawn figures (opaque white background, so they read the same in dark mode).
 Colour means quantity, as in the simulation (InertiaUnity.cs in ../interapt-unity-simulations): the moment of inertia
-and its ellipsoid forst-grün, ω uni-blau-1, L uni-blau-3, the torque physik-gelb; forces, axes and apparatus outlines
+and its ellipsoid uni-blau-4, ω uni-blau-1, L uni-blau-3, the torque physik-gelb; forces, axes and apparatus outlines
 graphite. Labelling figures use graphite only. Helpers copied from the diffusion module's script.
 Usage: python3 tools/make_figures.py frontend/src/assets/images"""
 import math, sys, os
 
 OUT = sys.argv[1]
 NAVY = 'rgb(21,50,104)'       # text
-THETA = 'rgb(37,105,81)'      # forst-grün: Θ, the ellipsoid, the polar plot's points
+THETA = 'rgb(80,165,210)'     # uni-blau-4: Θ, the ellipsoid, the polar plot's points
 OMEGA = 'rgb(21,50,104)'      # uni-blau-1
 LVEC = 'rgb(0,145,200)'       # uni-blau-3
 TORQUE = 'rgb(253,166,66)'    # physik-gelb
@@ -314,7 +314,7 @@ def tangentialebene():
     b = ''
     cx, cy = 220, 230
     a, bb, rot = 150, 70, -30            # the section ellipse, its long axis tilted
-    b += ellipse(cx, cy, a, bb, 'rgb(37,105,81)', THETA, 2, rot, '', 0.12)
+    b += ellipse(cx, cy, a, bb, THETA, THETA, 2, rot, '', 0.12)
     b += line(cx, 30, cx, 420, GRAPH, 1.6, '7 5')
     # where the vertical axis pierces the ellipse (upwards)
     t = math.radians(rot)
