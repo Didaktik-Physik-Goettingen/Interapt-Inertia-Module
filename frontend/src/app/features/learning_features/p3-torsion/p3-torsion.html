@@ -1,0 +1,57 @@
+<div class="container">
+    <div class="card">
+        <h1>Drehschwingungen ({{ page() }}/3)</h1>
+        @switch (page()) {
+            @case (1) { <p class="page-subheadline">Die Winkelrichtgröße</p> }
+            @case (2) { <p class="page-subheadline">Schwingungsdauer und Trägheitsmoment</p> }
+            @default { <p class="page-subheadline">Messen mit dem Drehgestell</p> }
+        }
+
+        <div class="content">
+            @if (page() === 1) {
+                <div [innerHTML]="html['torsionText1a']"></div>
+                <div class="full-width-image-container figure-small">
+                    <img src="assets/images/p3_torsion/winkelrichtgroesse.svg" alt="Scheibe mit Gradeinteilung auf der waagerechten Drillachse, von vorn gesehen; ein Faden ist am Rand befestigt und trägt ein Gewicht; der Hebelarm r und der Ausschlag phi sind eingezeichnet" class="full-width-image">
+                    <p class="image-description" [innerHTML]="html['torsionText1b']"></p>
+                </div>
+                <p [innerHTML]="html['torsionText1c']"></p>
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['torsionText1d']"></div>
+                </div>
+                <app-question [questionId]="q.question1.questionId" [def]="q.question1" (answered)="onAnswered('question1', $event)" />
+                <app-question [questionId]="q.question2.questionId" [def]="q.question2" (answered)="onAnswered('question2', $event)" />
+                <app-question [questionId]="q.question3.questionId" [def]="q.question3" (answered)="onAnswered('question3', $event)" />
+            }
+
+            @if (page() === 2) {
+                <div [innerHTML]="html['torsionText2a']"></div>
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['torsionText2b']"></div>
+                </div>
+                <div class="link-box" [innerHTML]="html['torsionText2c']"></div>
+                <p [innerHTML]="html['torsionText2d']"></p>
+                <app-question [questionId]="q.question4.questionId" [def]="q.question4" (answered)="onAnswered('question4', $event)" />
+                <p [innerHTML]="html['torsionText2e']"></p>
+                <app-sim-embed presetId="p3-torsion" />
+                <app-question [questionId]="q.question5.questionId" [def]="q.question5" (answered)="onAnswered('question5', $event)" />
+            }
+
+            @if (page() === 3) {
+                <div [innerHTML]="html['torsionText3a']"></div>
+                <div class="link-box" [innerHTML]="html['torsionText3b']"></div>
+                <app-question [questionId]="q.question6.questionId" [def]="q.question6" (answered)="onAnswered('question6', $event)" />
+                <app-question [questionId]="q.question7.questionId" [def]="q.question7" (answered)="onAnswered('question7', $event)" />
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['torsionText3c']"></div>
+                </div>
+            }
+        </div>
+
+        <div class="button-container">
+            @if (!isFirstPage || devMode.isEnabled) {
+                <button class="btn btn-back" (click)="goBack()">{{ isFirstPage ? '← ' + back.label : '← Zurück' }}</button>
+            }
+            <button class="btn" (click)="goForward()" [disabled]="page() === 2 && !gate('p3-torsion')">{{ isLastPage ? forward.label + ' →' : 'Weiter →' }}</button>
+        </div>
+    </div>
+</div>

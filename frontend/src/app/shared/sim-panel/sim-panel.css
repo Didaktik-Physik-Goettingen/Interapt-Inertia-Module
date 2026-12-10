@@ -1,0 +1,225 @@
+/* sits directly below the sim frame; layout classes from styles_simulation.css.
+   Rows: sliders, switches, readouts, buttons, hints */
+.sim-panel {
+    margin-top: 0.75rem;
+    padding: 1.25rem 2rem;
+    text-align: left;                   /* the page text is justified */
+    line-height: 1.5;
+}
+
+/* up to three sliders in one row (p5) */
+.sim-panel .sim-controls {
+    gap: 2rem;
+    margin-bottom: 0;
+}
+
+.sim-panel .sim-controls-group {
+    flex-basis: 200px;
+}
+
+/* four sliders: two rows of two, not three and one; six (free simulation): two rows of three */
+.sim-panel .sim-controls--pairs .sim-controls-group {
+    flex-basis: calc(50% - 1rem);
+}
+
+.sim-panel .sim-controls--triples .sim-controls-group {
+    flex-basis: calc(33% - 1.5rem);
+}
+
+/* fixed height: the subscript in θ₀ (innerHTML, unreachable for scoped styles) would make its line taller */
+.sim-slider-label {
+    height: 1.5em;
+}
+
+.sim-panel .sim-controls-group output {
+    font-variant-numeric: tabular-nums;
+}
+
+.sim-panel .sim-toolbar {
+    padding: 0 0 1rem;
+}
+
+.sim-panel .sim-switch-container {
+    padding-bottom: 0;
+}
+
+/* off is neutral grey, not the red of the Pohl switch: off is not an error here */
+.sim-panel .sim-switch span {
+    background-color: var(--grau-60);
+}
+
+.sim-panel .sim-switch input:checked + span {
+    background-color: var(--switch-on);
+}
+
+/* page buttons, then Pause and Zurücksetzen, in one row (up to five, free simulation) */
+.sim-panel .sim-run-controls {
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.sim-panel .sim-run-controls .eval-btn {
+    flex: 1 1 110px;
+    max-width: 220px;
+}
+
+.sim-readouts {
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+    font-size: 1.1rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 1rem;
+}
+
+/* the body: a small segmented choice, the one parameter that isn't on a scale (D6) */
+.sim-choice {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.sim-choice-option {
+    font: inherit;
+    padding: 0.3rem 0.9rem;
+    border: 1px solid var(--button-border-color);
+    border-radius: min(6px, var(--radius-max));
+    background: var(--card-bg);
+    color: var(--text-primary);
+    cursor: pointer;
+}
+
+.sim-choice-option:hover:not(:disabled) {
+    background: var(--button-color-hover);
+}
+
+.sim-choice-option--on {
+    background: var(--control-fill);
+    color: var(--control-text);
+}
+
+.sim-choice-option--on:hover:not(:disabled) {
+    background: var(--control-fill);
+}
+
+.sim-choice-option:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+/* the stopwatch: the time and its two buttons in one row */
+.sim-stopwatch {
+    align-items: center;
+    gap: 1rem;
+}
+
+.sim-stopwatch .eval-btn {
+    width: auto;
+    min-width: 6rem;
+}
+
+.sim-stopwatch-time {
+    display: inline-block;
+    min-width: 5.5em;
+    text-align: right;
+}
+
+/* Part B: the picked marks */
+.sim-picks {
+    margin: 0 0 0.75rem;
+    font-size: 0.95rem;
+}
+
+.sim-picks p {
+    margin: 0;
+    text-align: center;
+}
+
+.sim-picks-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+}
+
+.sim-picks-table th,
+.sim-picks-table td {
+    padding: 0.2rem 0.5rem;
+    border-bottom: 1px solid var(--border-soft);
+    text-align: right;
+}
+
+.sim-picks-table th {
+    font-weight: 600;
+    text-align: right;
+}
+
+.sim-hints {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.sim-hints p {
+    margin: 0.25rem 0 0;
+}
+
+.sim-gate-hint {
+    color: var(--text-secondary);
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    .sim-panel {
+        padding: 1rem;
+    }
+
+    /* stacked column (styles_simulation.css): the basis above would be a height */
+    .sim-panel .sim-controls {
+        gap: 0.5rem;
+    }
+
+    .sim-panel .sim-controls-group,
+    .sim-panel .sim-controls--pairs .sim-controls-group,
+    .sim-panel .sim-controls--triples .sim-controls-group {
+        flex-basis: auto;
+    }
+
+    /* switches one below the other, aligned with the sliders */
+    .sim-panel .sim-toolbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    /* two buttons per row */
+    .sim-panel .sim-run-controls {
+        gap: 0.75rem;
+    }
+
+    .sim-panel .sim-run-controls .eval-btn {
+        flex-basis: calc(50% - 0.375rem);
+        max-width: none;
+    }
+
+    .sim-readouts {
+        gap: 1rem;
+    }
+
+    /* the stopwatch's time and both buttons stay on one line */
+    .sim-stopwatch {
+        gap: 0.5rem;
+        font-size: 1rem;
+    }
+
+    .sim-stopwatch .eval-btn {
+        min-width: 4.25rem;
+    }
+
+    .sim-stopwatch-time {
+        min-width: 4.5em;
+    }
+}

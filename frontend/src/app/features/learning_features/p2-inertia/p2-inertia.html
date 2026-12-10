@@ -1,0 +1,51 @@
+<div class="container">
+    <div class="card">
+        <h1>Das Trägheitsmoment ({{ page() }}/3)</h1>
+        @switch (page()) {
+            @case (1) { <p class="page-subheadline">Masse der Drehbewegung</p> }
+            @case (2) { <p class="page-subheadline">Es kommt auf die Achse an</p> }
+            @default { <p class="page-subheadline">Vom Massenpunkt zum Körper</p> }
+        }
+
+        <div class="content">
+            @if (page() === 1) {
+                <div [innerHTML]="html['inertiaText1a']"></div>
+                <div class="full-width-image-container figure-small">
+                    <img src="assets/images/p2_inertia/massenpunkte.svg" alt="Eine senkrechte Drehachse, um die drei Massenpunkte auf Kreisen laufen; ihre Abstände von der Achse sind als r-senkrecht eins bis drei eingezeichnet" class="full-width-image">
+                    <p class="image-description" [innerHTML]="html['inertiaText1b']"></p>
+                </div>
+                <div [innerHTML]="html['inertiaText1c']"></div>
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['inertiaText1d']"></div>
+                </div>
+                <app-question [questionId]="q.question1.questionId" [def]="q.question1" (answered)="onAnswered('question1', $event)" />
+                <app-question [questionId]="q.question2.questionId" [def]="q.question2" (answered)="onAnswered('question2', $event)" />
+            }
+
+            @if (page() === 2) {
+                <p [innerHTML]="html['inertiaText2a']"></p>
+                <app-question [questionId]="q.question3.questionId" [def]="q.question3" (answered)="onAnswered('question3', $event)" />
+                <p [innerHTML]="html['inertiaText2b']"></p>
+                <app-sim-embed presetId="p2-axes" />
+                <app-question [questionId]="q.question4.questionId" [def]="q.question4" (answered)="onAnswered('question4', $event)" />
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['inertiaText2c']"></div>
+                </div>
+            }
+
+            @if (page() === 3) {
+                <div [innerHTML]="html['inertiaText3a']"></div>
+                <p [innerHTML]="html['inertiaText3b']"></p>
+                <app-question [questionId]="q.question5.questionId" [def]="q.question5" (answered)="onAnswered('question5', $event)" />
+                <app-question [questionId]="q.question6.questionId" [def]="q.question6" (answered)="onAnswered('question6', $event)" />
+            }
+        </div>
+
+        <div class="button-container">
+            @if (!isFirstPage || devMode.isEnabled) {
+                <button class="btn btn-back" (click)="goBack()">{{ isFirstPage ? '← ' + back.label : '← Zurück' }}</button>
+            }
+            <button class="btn" (click)="goForward()" [disabled]="page() === 2 && !gate('p2-axes')">{{ isLastPage ? forward.label + ' →' : 'Weiter →' }}</button>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,69 @@
+<div class="container">
+    <div class="card">
+        <h1>Das Trägheitsellipsoid ({{ page() }}/4)</h1>
+        @switch (page()) {
+            @case (1) { <p class="page-subheadline">Trägheitsmoment und Richtung</p> }
+            @case (2) { <p class="page-subheadline">Das Ellipsoid</p> }
+            @case (3) { <p class="page-subheadline">Erwartung: der Würfel</p> }
+            @default { <p class="page-subheadline">Das Polardiagramm</p> }
+        }
+
+        <div class="content">
+            @if (page() === 1) {
+                <p [innerHTML]="html['ellipsoidText1a']"></p>
+                <div [innerHTML]="html['ellipsoidText1b']"></div>
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['ellipsoidText1c']"></div>
+                </div>
+                <app-question [questionId]="q.question1.questionId" [def]="q.question1" (answered)="onAnswered('question1', $event)" />
+                <app-question [questionId]="q.question2.questionId" [def]="q.question2" (answered)="onAnswered('question2', $event)" />
+            }
+
+            @if (page() === 2) {
+                <div [innerHTML]="html['ellipsoidText2a']"></div>
+                <p [innerHTML]="html['ellipsoidText2b']"></p>
+                <app-sim-embed presetId="p5-ellipsoid" />
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['ellipsoidText2c']"></div>
+                </div>
+                <app-question [questionId]="q.question3.questionId" [def]="q.question3" (answered)="onAnswered('question3', $event)" />
+                <app-question [questionId]="q.question4.questionId" [def]="q.question4" (answered)="onAnswered('question4', $event)" />
+            }
+
+            @if (page() === 3) {
+                <p [innerHTML]="html['ellipsoidText3a']"></p>
+                <app-question [questionId]="q.question5.questionId" [def]="q.question5" (answered)="onAnswered('question5', $event)" />
+                <p [innerHTML]="html['ellipsoidText3b']"></p>
+                <app-sim-embed presetId="p5-cube" />
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['ellipsoidText3c']"></div>
+                </div>
+                <app-question [questionId]="q.question6.questionId" [def]="q.question6" (answered)="onAnswered('question6', $event)" />
+            }
+
+            @if (page() === 4) {
+                <p [innerHTML]="html['ellipsoidText4a']"></p>
+                <div class="full-width-image-container figure-small">
+                    <img src="assets/images/p5_ellipsoid/polardiagramm.svg" alt="Polardiagramm mit Winkelskala von 0 bis 330 Grad; dreizehn gefüllte Punkte für 0 bis 180 Grad und ihre um 180 Grad gedrehten hohlen Gegenstücke liegen auf einer geneigten Ellipse; ihre große und kleine Halbachse a und b sind eingezeichnet" class="full-width-image">
+                    <p class="image-description" [innerHTML]="html['ellipsoidText4b']"></p>
+                </div>
+                <p [innerHTML]="html['ellipsoidText4c']"></p>
+                <app-question [questionId]="q.question7.questionId" [def]="q.question7" (answered)="onAnswered('question7', $event)" />
+                <app-question [questionId]="q.question8.questionId" [def]="q.question8" (answered)="onAnswered('question8', $event)" />
+                <p [innerHTML]="html['ellipsoidText4d']"></p>
+                <app-sim-embed presetId="p5-polar" />
+                <app-question [questionId]="q.question9.questionId" [def]="q.question9" (answered)="onAnswered('question9', $event)" />
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['ellipsoidText4e']"></div>
+                </div>
+            }
+        </div>
+
+        <div class="button-container">
+            @if (!isFirstPage || devMode.isEnabled) {
+                <button class="btn btn-back" (click)="goBack()">{{ isFirstPage ? '← ' + back.label : '← Zurück' }}</button>
+            }
+            <button class="btn" (click)="goForward()" [disabled]="forwardLocked">{{ isLastPage ? forward.label + ' →' : 'Weiter →' }}</button>
+        </div>
+    </div>
+</div>

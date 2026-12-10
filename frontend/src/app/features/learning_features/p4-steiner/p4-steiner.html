@@ -1,0 +1,43 @@
+<div class="container">
+    <div class="card">
+        <h1>Der Satz von Steiner ({{ page() }}/2)</h1>
+        @switch (page()) {
+            @case (1) { <p class="page-subheadline">Achse durch den Schwerpunkt</p> }
+            @default { <p class="page-subheadline">Parallele Achsen</p> }
+        }
+
+        <div class="content">
+            @if (page() === 1) {
+                <p [innerHTML]="html['steinerText1a']"></p>
+                <div class="full-width-image-container figure-small">
+                    <img src="assets/images/p4_steiner/steiner.svg" alt="Ein flacher Körper mit dem Schwerpunkt S; durch S eine Achse senkrecht zur Zeichenebene und eine parallele Achse A im Abstand d; ein Massenelement mit seinen Abständen zu beiden Achsen" class="full-width-image">
+                    <p class="image-description" [innerHTML]="html['steinerText1b']"></p>
+                </div>
+                <div [innerHTML]="html['steinerText1c']"></div>
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['steinerText1d']"></div>
+                </div>
+                <app-question [questionId]="q.question1.questionId" [def]="q.question1" (answered)="onAnswered('question1', $event)" />
+                <app-question [questionId]="q.question2.questionId" [def]="q.question2" (answered)="onAnswered('question2', $event)" />
+            }
+
+            @if (page() === 2) {
+                <p [innerHTML]="html['steinerText2a']"></p>
+                <app-sim-embed presetId="p4-steiner" />
+                <p [innerHTML]="html['steinerText2b']"></p>
+                <app-question [questionId]="q.question3.questionId" [def]="q.question3" (answered)="onAnswered('question3', $event)" />
+                <app-question [questionId]="q.question4.questionId" [def]="q.question4" (answered)="onAnswered('question4', $event)" />
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['steinerText2c']"></div>
+                </div>
+            }
+        </div>
+
+        <div class="button-container">
+            @if (!isFirstPage || devMode.isEnabled) {
+                <button class="btn btn-back" (click)="goBack()">{{ isFirstPage ? '← ' + back.label : '← Zurück' }}</button>
+            }
+            <button class="btn" (click)="goForward()" [disabled]="page() === 2 && !gate('p4-steiner')">{{ isLastPage ? forward.label + ' →' : 'Weiter →' }}</button>
+        </div>
+    </div>
+</div>

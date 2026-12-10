@@ -1,0 +1,96 @@
+<div class="sim-controls-panel sim-panel">
+    @for (c of choices; track c.key) {
+        <div class="sim-choice" role="radiogroup" [attr.aria-label]="c.label">
+            <strong>{{ c.label }}:</strong>
+            @for (id of c.options; track id) {
+                <button type="button" class="sim-choice-option" role="radio" [attr.aria-checked]="isBody(id)"
+                    [class.sim-choice-option--on]="isBody(id)" [disabled]="disabled" (click)="embed.setBody(id)">
+                    {{ bodyLabels[id] }}
+                </button>
+            }
+        </div>
+    }
+
+    @if (sliders.length) {
+        <div class="sim-controls" [class.sim-controls--pairs]="sliders.length === 4"
+            [class.sim-controls--triples]="sliders.length >= 5">
+            @for (c of sliders; track c.key) {
+                <div class="sim-controls-group">
+                    <div class="sim-slider-label">
+                        <strong [innerHTML]="c.label + ': '"></strong>
+                        <output>{{ sliderText(c) }}</output>
+                    </div>
+                    <input class="sim-slider" type="range" [min]="sliderMin(c)" [max]="sliderMax(c)" [step]="sliderStep(c)"
+                        [value]="sliderPosition(c)" [disabled]="disabled"
+                        (input)="onSliderInput(c, $event)" (change)="onSliderChange(c, $event)">
+                </div>
+            }
+        </div>
+    }
+
+    @if (switches.length) {
+        <div class="sim-toolbar">
+            @for (c of switches; track c.label) {
+                <div class="sim-switch-container">
+                    <label class="sim-switch">
+                        <input type="checkbox" [checked]="isOn(c)" [disabled]="disabled" (change)="onSwitch(c, $event)">
+                        <span></span>
+                    </label>
+                    <span [innerHTML]="c.label"></span>
+                </div>
+            }
+        </div>
+    }
+
+    @if (hasReadout('stopwatch')) {
+        <div class="sim-readouts sim-stopwatch">
+            <span>Stoppuhr: <output class="sim-stopwatch-time">{{ stopwatchText }}</output></span>
+            <button class="eval-btn" [disabled]="disabled" (click)="embed.stopwatch('toggle')">{{ stopwatchRunning ? 'Stopp' : 'Start' }}</button>
+            <button class="eval-btn" [disabled]="disabled" (click)="embed.stopwatch('reset')">Null</button>
+        </div>
+    }
+
+    <div class="sim-run-controls">
+        @for (c of buttons; track c.label) {
+            <button class="eval-btn" [disabled]="disabled" (click)="onButton(c)">{{ c.label }}</button>
+        }
+        <button class="eval-btn" [disabled]="disabled" (click)="embed.togglePause()">{{ paused ? 'Weiter' : 'Pause' }}</button>
+        @if (resettable) {
+            <button class="eval-btn" [disabled]="disabled" (click)="onReset()">Zurücksetzen</button>
+        }
+    </div>
+
+    @if (hasReadout('picks')) {
+        <div class="sim-picks" data-no-mark>
+            @switch (stripState) {
+                @case ('ready') { <p>Lassen Sie die Masse los. Nach einem Umlauf liegt der Papierstreifen flach unter dem Rad.</p> }
+                @case ('running') { <p>Die Masse fällt, der Zeitmarkengeber zeichnet alle 0,1&nbsp;s eine Marke …</p> }
+                @default {
+                    @if (pickRows.length === 0) {
+                        <p>Klicken Sie auf dem Streifen die Zeitmarken an, die Sie ausmessen wollen (ein zweiter Klick nimmt eine Marke zurück).</p>
+                    } @else {
+                        <table class="sim-picks-table">
+                            <thead>
+                                <tr><th>Marke <i>n</i></th><th><i>t</i> = <i>n</i> · 0,1&nbsp;s</th><th>Position <i>s</i> in mm</th><th>Abstand zur vorigen Marke in mm</th></tr>
+                            </thead>
+                            <tbody>
+                                @for (r of pickRows; track r.index) {
+                                    <tr><td>{{ r.index }}</td><td>{{ r.time }}&nbsp;s</td><td>{{ r.position }}</td><td>{{ r.spacing }}</td></tr>
+                                }
+                            </tbody>
+                        </table>
+                    }
+                }
+            }
+        </div>
+    }
+
+    <div class="sim-hints">
+        @if (mouseHint()) {
+            <p>Ansicht drehen: mit gedrückter Maustaste ziehen · Zoomen: Mausrad</p>
+        }
+        @if (embed.config.gateHint && !embed.gateReached) {
+            <p class="sim-gate-hint">{{ embed.config.gateHint }}</p>
+        }
+    </div>
+</div>

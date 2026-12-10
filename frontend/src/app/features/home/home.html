@@ -1,0 +1,72 @@
+<div class="container">
+    <div class="card">
+        <h1>Lernmodul „Trägheitsmoment“</h1>
+        <p class="home-intro">
+            In diesem Versuch bestimmen Sie Trägheitsmomente auf zwei Arten: aus den Drehschwingungen verschiedener Körper
+            auf einem Drehgestell und aus der Winkelbeschleunigung eines Rades, das eine fallende Masse antreibt. Das
+            Lernmodul führt Sie vom Versuchsaufbau über das Trägheitsmoment, die Drehschwingung und den Satz von Steiner zum
+            Trägheitsellipsoid, das Sie in einer 3D-Simulation drehen können, und weiter zu Teil B und zur Messstrategie.
+        </p>
+
+        <details class="spoiler">
+            <summary class="spoiler-summary">Worum geht es physikalisch?</summary>
+            <div class="spoiler-content">
+                <p>
+                    Was die Masse für die geradlinige Bewegung ist, ist das Trägheitsmoment für die Drehung. Anders als die
+                    Masse hängt es aber von der Achse ab: Eine Eiskunstläuferin dreht sich schneller, wenn sie die Arme
+                    anzieht, und ein Stab lässt sich um seine Längsachse viel leichter drehen als quer dazu.
+                </p>
+                <p>
+                    Wie das Trägheitsmoment eines Körpers von der Richtung der Achse abhängt, fasst ein einziges Gebilde
+                    zusammen, das Trägheitsellipsoid. Es erklärt auch, warum Räder ausgewuchtet werden und warum sich ein
+                    Kreisel so eigenartig bewegt.
+                </p>
+            </div>
+        </details>
+
+        <details class="spoiler">
+            <summary class="spoiler-summary">Wie funktioniert das Lernmodul?</summary>
+            <div class="spoiler-content">
+                <p>
+                    Das Lernmodul ist ein linearer Weg. Unterwegs beantworten Sie Fragen, die Sie beliebig oft
+                    wiederholen können, und arbeiten mit einer 3D-Simulation: Körper auf dem Drehgestell, ihr
+                    Trägheitsellipsoid, der Satz von Steiner, das Polardiagramm und das Rad mit dem Papierstreifen aus
+                    Teil B. Die Körper der Simulation haben andere Maße als die im Labor.
+                </p>
+                <p>
+                    Begriffe, die im Text hervorgehoben sind, werden im Glossar erklärt. Ein Klick darauf öffnet
+                    die Erklärung, ohne dass Sie die Seite verlassen.
+                </p>
+            </div>
+        </details>
+
+        <div class="home-paths">
+            <!-- The whole card is the link. To bring the button back: <section class="path-card…"> instead of <a …>, and uncomment the button below. -->
+            <a class="path-card" routerLink="/learning/p1-setup">
+                <div class="path-card-body">
+                    <h3 class="path-card-title">Ihr Weg durch das Lernmodul</h3>
+                    <p class="path-card-focus">Vom Versuchsaufbau über das Ellipsoid zur Messung</p>
+                    <ol class="path-card-steps">
+                        @for (seg of segments; track seg.id) {
+                            <li class="path-step" [class.path-step--sub]="seg.sub">
+                                <span class="path-marker" aria-hidden="true">
+                                    @if (seg.icon) {
+                                        <svg viewBox="0 0 16 16"><path [attr.d]="seg.icon"/></svg>
+                                    } @else {
+                                        {{ seg.number }}
+                                    }
+                                </span>
+                                {{ seg.label }}
+                            </li>
+                        }
+                    </ol>
+                    <!-- <a routerLink="/learning/p1-setup" class="btn path-card-btn">Lernmodul starten</a> -->
+                </div>
+            </a>
+        </div>
+
+        <p class="home-goal">
+            Am Ende: <strong>die freie Simulation am Drehgestell</strong> und <strong>Ihre persönliche Zusammenfassung</strong>
+        </p>
+    </div>
+</div>

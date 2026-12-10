@@ -1,0 +1,40 @@
+<div class="container">
+    <div class="card">
+        <h1>Vom Ellipsoid zum Kreisel ({{ page() }}/2)</h1>
+        @switch (page()) {
+            @case (1) { <p class="page-subheadline">Drehimpuls und Winkelgeschwindigkeit</p> }
+            @default { <p class="page-subheadline">Das Rad des Kreisels</p> }
+        }
+
+        <div class="content">
+            @if (page() === 1) {
+                <p [innerHTML]="html['outlookText1a']"></p>
+                <div class="full-width-image-container figure-small">
+                    <img src="assets/images/p8_outlook/tangentialebene.svg" alt="Schnitt durch ein geneigtes Ellipsoid; die senkrechte Drehachse mit omega durchstößt es in einem Punkt; dort ist die Tangentialebene als Linie gezeichnet und L als Pfeil senkrecht zu ihr, schräg zur Achse" class="full-width-image">
+                    <p class="image-description" [innerHTML]="html['outlookText1d']"></p>
+                </div>
+                <p [innerHTML]="html['outlookText1b']"></p>
+                <app-sim-embed presetId="p8-l-omega" />
+                <app-question [questionId]="q.question1.questionId" [def]="q.question1" (answered)="onAnswered('question1', $event)" />
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['outlookText1c']"></div>
+                </div>
+                <app-question [questionId]="q.question2.questionId" [def]="q.question2" (answered)="onAnswered('question2', $event)" />
+            }
+
+            @if (page() === 2) {
+                <p [innerHTML]="html['outlookText2a']"></p>
+                <app-question [questionId]="q.question3.questionId" [def]="q.question3" (answered)="onAnswered('question3', $event)" />
+                <app-question [questionId]="q.question4.questionId" [def]="q.question4" (answered)="onAnswered('question4', $event)" />
+                <div class="link-box" [innerHTML]="html['outlookText2b']"></div>
+            }
+        </div>
+
+        <div class="button-container">
+            @if (!isFirstPage || devMode.isEnabled) {
+                <button class="btn btn-back" (click)="goBack()">{{ isFirstPage ? '← ' + back.label : '← Zurück' }}</button>
+            }
+            <button class="btn" (click)="goForward()" [disabled]="page() === 1 && !gate('p8-l-omega')">{{ isLastPage ? forward.label + ' →' : 'Weiter →' }}</button>
+        </div>
+    </div>
+</div>

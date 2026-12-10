@@ -1,0 +1,58 @@
+<div class="container">
+    <div class="card">
+        <h1>Teil B: Winkelbeschleunigung ({{ page() }}/3)</h1>
+        @switch (page()) {
+            @case (1) { <p class="page-subheadline">Drehmoment und Winkelbeschleunigung</p> }
+            @case (2) { <p class="page-subheadline">Der Papierstreifen</p> }
+            @default { <p class="page-subheadline">Das Rad als Pendel</p> }
+        }
+
+        <div class="content">
+            @if (page() === 1) {
+                <p [innerHTML]="html['accelText1a']"></p>
+                <div class="full-width-image-container figure-small">
+                    <img src="assets/images/p6_acceleration/kraefte.svg" alt="Großes Rad mit kleinem Rad auf derselben Achse; ein Faden läuft vom kleinen Rad senkrecht nach unten zu einer Masse. An der Masse zeigen die Gewichtskraft m g nach unten und die Fadenkraft F nach oben; am kleinen Rad zieht die Fadenkraft F im Abstand r von der Achse nach unten" class="full-width-image">
+                    <p class="image-description" [innerHTML]="html['accelText1b']"></p>
+                </div>
+                <div [innerHTML]="html['accelText1c']"></div>
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['accelText1d']"></div>
+                </div>
+                <app-question [questionId]="q.question1.questionId" [def]="q.question1" (answered)="onAnswered('question1', $event)" />
+                <app-question [questionId]="q.question2.questionId" [def]="q.question2" (answered)="onAnswered('question2', $event)" />
+                <app-question [questionId]="q.question3.questionId" [def]="q.question3" (answered)="onAnswered('question3', $event)" />
+            }
+
+            @if (page() === 2) {
+                <div [innerHTML]="html['accelText2a']"></div>
+                <p [innerHTML]="html['accelText2b']"></p>
+                <app-sim-embed presetId="p6-strip" />
+                @if (hasSpacings()) {
+                    <app-points-plot [series]="spacings()" xLabel="t in s" yLabel="Δs in mm"
+                        caption="Abstand jeder angeklickten Marke zur vorigen, über der Zeit seit der ersten Marke (nur Punkte)" />
+                }
+                <app-question [questionId]="q.question4.questionId" [def]="q.question4" (answered)="onAnswered('question4', $event)" />
+                <app-question [questionId]="q.question5.questionId" [def]="q.question5" (answered)="onAnswered('question5', $event)" />
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['accelText2c']"></div>
+                </div>
+                <app-question [questionId]="q.question6.questionId" [def]="q.question6" (answered)="onAnswered('question6', $event)" />
+            }
+
+            @if (page() === 3) {
+                <p [innerHTML]="html['accelText3a']"></p>
+                <div [innerHTML]="html['accelText3b']"></div>
+                <div class="link-box" [innerHTML]="html['accelText3c']"></div>
+                <app-question [questionId]="q.question7.questionId" [def]="q.question7" (answered)="onAnswered('question7', $event)" />
+                <app-question [questionId]="q.question8.questionId" [def]="q.question8" (answered)="onAnswered('question8', $event)" />
+            }
+        </div>
+
+        <div class="button-container">
+            @if (!isFirstPage || devMode.isEnabled) {
+                <button class="btn btn-back" (click)="goBack()">{{ isFirstPage ? '← ' + back.label : '← Zurück' }}</button>
+            }
+            <button class="btn" (click)="goForward()" [disabled]="page() === 2 && !gate('p6-strip')">{{ isLastPage ? forward.label + ' →' : 'Weiter →' }}</button>
+        </div>
+    </div>
+</div>

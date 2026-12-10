@@ -1,0 +1,62 @@
+<div class="container">
+    <div class="card">
+        <h1>Einstieg: Versuchsaufbau ({{ page() }}/3)</h1>
+        @switch (page()) {
+            @case (1) { <p class="page-subheadline">Einführung</p> }
+            @case (2) { <p class="page-subheadline">Komponenten</p> }
+            @default { <p class="page-subheadline">Messprogramm</p> }
+        }
+
+        <div class="content">
+            @if (page() === 1) {
+                <div [innerHTML]="html['setupText1a']"></div>
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['setupText1b']"></div>
+                </div>
+                <app-question [questionId]="q.question1.questionId" [def]="q.question1" (answered)="onAnswered('question1', $event)" />
+            }
+
+            @if (page() === 2) {
+                <p [innerHTML]="html['setupText2a']"></p>
+                <div class="full-width-image-container">
+                    <img src="assets/images/p1_setup/versuch.jpg" alt="Foto des Versuchsplatzes: rechts das Drehgestell auf einem Dreibein mit einem Ring, in dem eine Spiralfeder sitzt, und einem Träger obenauf; davor Probekörper aus Holz und Metall und ein Stab mit Gewichten; links zwei große Speichenräder auf einem Brett" class="full-width-image">
+                    <p class="image-description" [innerHTML]="html['setupText2b']"></p>
+                </div>
+                <div class="full-width-image-container figure-small">
+                    <img src="assets/images/p1_setup/drehgestell.svg" alt="Schema des Drehgestells in der Seitenansicht, beschriftet: Träger, Drillachse, Spiralfeder, Rahmen, Stativ" class="full-width-image">
+                    <p class="image-description" [innerHTML]="html['setupText2c']"></p>
+                </div>
+                <app-question [questionId]="q.question2.questionId" [def]="q.question2" (answered)="onAnswered('question2', $event)" />
+
+                <!-- the labelled figure only once the labelling task is solved: it is its solution -->
+                @if (solved['question2']) {
+                    <div class="full-width-image-container figure-small">
+                        <img src="assets/images/p1_setup/rad.svg" alt="Derselbe Aufbau für Teil B beschriftet: Felge mit Registrierpapier, kleines Rad, Faden, fallende Masse, Zeitmarkengeber" class="full-width-image">
+                        <p class="image-description" [innerHTML]="html['setupText2d']"></p>
+                    </div>
+                }
+
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['setupText2e']"></div>
+                </div>
+                <app-question [questionId]="q.question3.questionId" [def]="q.question3" (answered)="onAnswered('question3', $event)" />
+            }
+
+            @if (page() === 3) {
+                <div [innerHTML]="html['setupText3a']"></div>
+                <div class="learning-lamp">
+                    <div class="learning-lamp-text" [innerHTML]="html['setupText3b']"></div>
+                </div>
+                <app-question [questionId]="q.question4.questionId" [def]="q.question4" (answered)="onAnswered('question4', $event)" />
+                <app-question [questionId]="q.question5.questionId" [def]="q.question5" (answered)="onAnswered('question5', $event)" />
+            }
+        </div>
+
+        <div class="button-container">
+            @if (!isFirstPage) {
+                <button class="btn btn-back" (click)="goBack()">← Zurück</button>
+            }
+            <button class="btn" (click)="goForward()">{{ isLastPage ? forward.label + ' →' : 'Weiter →' }}</button>
+        </div>
+    </div>
+</div>
