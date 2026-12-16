@@ -35,7 +35,7 @@ Das Drehmoment ist für die Drehung, was die Kraft für die Verschiebung ist: $\
 bei fester Achse $D = \\Theta\\,\\alpha$. Wichtig ist der senkrechte Abstand der Wirkungslinie von der Achse, der
 Hebelarm: Ein Gewicht $m\\,g$ an einem Faden im Abstand $r$ von der Achse übt $D = m\\,g\\,r$ aus.<br><br>
 Die Anleitung schreibt im Kapitel zum Trägheitsmoment auch die
-<a data-glossary="torsion-constant" class="glossary-link">Winkelrichtgröße</a> mit $D$; dieses Lernmodul schreibt
+Winkelrichtgröße mit $D$; dieses Lernmodul schreibt
 dafür $D^*$.
         `);
     }

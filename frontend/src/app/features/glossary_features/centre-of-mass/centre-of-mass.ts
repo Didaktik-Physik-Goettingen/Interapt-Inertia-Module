@@ -33,9 +33,9 @@ Der Punkt $\\vec r_S = \\frac{1}{m}\\sum_i m_i\\,\\vec r_i$, der mit den Massen 
         this.centreOfMassFormulaText = this.sanitizer.bypassSecurityTrustHtml(`
 Bei homogenen, symmetrischen Körpern liegt er im Symmetriezentrum. Für Drehungen ist er der Bezugspunkt: Von allen
 parallelen Achsen hat die durch den Schwerpunkt das kleinste Trägheitsmoment, und der
-<a data-glossary="parallel-axis" class="glossary-link">Satz von Steiner</a> misst den Abstand $d$ von ihr aus.
+Satz von Steiner misst den Abstand $d$ von ihr aus.
 Liegt der Schwerpunkt eines Rades nicht auf seiner Achse, hat es eine
-<a data-glossary="imbalance" class="glossary-link">Unwucht</a>.
+Unwucht.
         `);
     }
 }

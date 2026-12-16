@@ -35,7 +35,7 @@ Eine ungleiche Massenverteilung um die Drehachse.
 Stellung stehen, sondern dreht sich, bis der Schwerpunkt unten liegt; beim Schwingen als Pendel verstärkt oder schwächt
 sie das rücktreibende Drehmoment, je nach Stellung.<br><br>
 <strong>Dynamische Unwucht:</strong> Die Drehachse ist keine
-<a data-glossary="principal-axis" class="glossary-link">Hauptträgheitsachse</a>. Dann sind Drehimpuls und
+Hauptträgheitsachse. Dann sind Drehimpuls und
 Winkelgeschwindigkeit nicht parallel, und die Lager müssen ein umlaufendes Drehmoment aufnehmen. Beim Auswuchten
 werden kleine Gewichte so gesetzt, dass beides verschwindet.
         `);

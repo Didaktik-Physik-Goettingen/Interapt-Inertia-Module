@@ -32,7 +32,7 @@ $\\Theta = \\Theta_S + m\\,d^2$
 
         this.parallelAxisFormulaText = this.sanitizer.bypassSecurityTrustHtml(`
 $\\Theta_S$ ist das Trägheitsmoment um eine Achse durch den
-<a data-glossary="centre-of-mass" class="glossary-link">Schwerpunkt</a>, $d$ der Abstand der parallelen Achse von ihr und
+Schwerpunkt, $d$ der Abstand der parallelen Achse von ihr und
 $m$ die Masse des Körpers. Der Abstand wird immer vom Schwerpunkt aus gemessen: Zwischen zwei Achsen, die beide nicht
 durch den Schwerpunkt gehen, gilt $\\Theta_2 - \\Theta_1 = m\\,(d_2^2 - d_1^2)$.<br><br>
 Weil $m\\,d^2 \\ge 0$ ist, hat die Achse durch den Schwerpunkt unter allen parallelen Achsen das kleinste

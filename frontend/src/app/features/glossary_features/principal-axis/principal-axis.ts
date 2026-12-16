@@ -33,7 +33,7 @@ Eine Achse, um die sich ein Körper so dreht, dass $\\vec L \\parallel \\vec\\om
         this.principalAxisFormulaText = this.sanitizer.bypassSecurityTrustHtml(`
 Jeder starre Körper hat durch jeden Punkt drei aufeinander senkrechte Hauptachsen, oft $A$, $B$, $C$ oder 1, 2, 3
 genannt. Die Trägheitsmomente um sie heißen
-<a data-glossary="principal-moment" class="glossary-link">Hauptträgheitsmomente</a>; das kleinste und das größte
+Hauptträgheitsmomente; das kleinste und das größte
 Trägheitsmoment aller Achsen durch diesen Punkt gehören zu Hauptachsen.<br><br>
 Symmetrieachsen eines Körpers sind Hauptachsen. Sind zwei oder drei Hauptträgheitsmomente gleich, ist die Wahl der
 Hauptachsen in der entsprechenden Ebene oder ganz frei.

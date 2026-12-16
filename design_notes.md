@@ -140,6 +140,7 @@ From the diffusion copy (whose frame is precession's): `shared/diffusion-sim/`, 
 - **The simulation is built on a copy of the Unity project** while the editor holds the lock: the Unity repo's `design_notes.md`, section 6. New scripts get their `.meta` (and so their GUID) in the copy: copy the `.meta` files back before the open editor imports the scripts and makes its own, or the scene loses its components.
 - **`fetch-sim.sh` with a local zip** for testing: `bash tools/fetch-sim.sh ../interapt-unity-simulations/Builds/InertiaWeb.zip`. `sim.version` names a release that doesn't exist yet.
 - **Headless Chrome** needs `--use-angle=swiftshader --enable-unsafe-swiftshader`; each embed loads its own copy of the build, so `/dev/sims` is slow there.
+- **No glossary links inside glossary entries** (Carlo, 2026-12-14): only the learning pages handle clicks on `data-glossary`; in an entry the link is dead. Other terms stay plain text there. Checked by `glossary-terms.spec.ts`.
 - Inherited: zoneless change detection (diffusion's notes, section 8), the portal's `php -S` needing `PHP_CLI_SERVER_WORKERS=4`.
 
 

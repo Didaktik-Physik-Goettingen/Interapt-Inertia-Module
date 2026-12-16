@@ -34,8 +34,8 @@ Die harmonische Schwingung eines drehbar gelagerten Körpers, den eine Drillfede
 Die Lösung ist eine harmonische Schwingung mit der Schwingungsdauer
 $$T = 2\\pi\\sqrt{\\frac{\\Theta}{D^*}} ,$$
 unabhängig von der Auslenkung, solange die Feder linear arbeitet. Bei bekannter
-<a data-glossary="torsion-constant" class="glossary-link">Winkelrichtgröße</a> $D^*$ liefert eine Zeitmessung das
-<a data-glossary="moment-of-inertia" class="glossary-link">Trägheitsmoment</a>. Es ist immer das Trägheitsmoment von allem,
+Winkelrichtgröße $D^*$ liefert eine Zeitmessung das
+Trägheitsmoment. Es ist immer das Trägheitsmoment von allem,
 was mitschwingt, beim Drehgestell also von Körper und Träger zusammen.
         `);
     }

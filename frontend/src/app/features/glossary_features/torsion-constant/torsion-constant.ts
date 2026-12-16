@@ -34,7 +34,7 @@ Die Konstante $D^*$ im rücktreibenden Drehmoment einer Drillfeder, $D = -D^*\\,
 $D^*$ ist für die Drehung, was die Federkonstante für die Dehnung ist. Statisch bestimmt man sie, indem man bekannte
 Drehmomente anlegt und den Ausschlag misst: Im Gleichgewicht ist $D^* = D/\\varphi$, mit $\\varphi$ im Bogenmaß.
 Mit ihr folgt aus der Schwingungsdauer einer
-<a data-glossary="torsional-oscillation" class="glossary-link">Drehschwingung</a> das Trägheitsmoment.<br><br>
+Drehschwingung das Trägheitsmoment.<br><br>
 Die Proportionalität gilt nur, solange die Feder frei arbeitet. Die Anleitung schreibt im Kapitel zum Trägheitsmoment $D$,
 im Kapitel zum Pohlschen Resonator $D^*$.
         `);

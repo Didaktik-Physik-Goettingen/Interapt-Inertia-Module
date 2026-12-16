@@ -34,9 +34,9 @@ $\\Theta = \\sum_i m_i\\,r_{\\perp i}^2 = \\int r_\\perp^2\\,\\mathrm{d}m$, mit 
 Das Trägheitsmoment gibt an, wie schwer sich ein Körper um eine Achse in Drehung versetzen lässt:
 $D = \\Theta\\,\\alpha$, $L = \\Theta\\,\\omega$, $E_\\text{rot} = \\tfrac12\\,\\Theta\\,\\omega^2$. Es ist keine Eigenschaft des Körpers
 allein, sondern des Körpers <em>und seiner Achse</em>. Masse weit von der Achse zählt quadratisch.<br><br>
-Für parallele Achsen gilt der <a data-glossary="parallel-axis" class="glossary-link">Satz von Steiner</a>, für Achsen in
+Für parallele Achsen gilt der Satz von Steiner, für Achsen in
 verschiedenen Richtungen durch denselben Punkt das
-<a data-glossary="inertia-ellipsoid" class="glossary-link">Trägheitsellipsoid</a>. Formeln für einfache Körper stehen in
+Trägheitsellipsoid. Formeln für einfache Körper stehen in
 der Literatur (Demtröder 1, Kap. 5.5; Gerthsen, Kap. 2.4); ein Beispiel: ein dünner Stab um seine Mitte,
 $\\Theta = \\tfrac{1}{12}\\,m\\,l^2$.
         `);

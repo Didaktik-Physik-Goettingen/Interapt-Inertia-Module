@@ -32,9 +32,9 @@ Ein Diagramm in Polarkoordinaten: zu jedem Winkel ein Punkt, dessen Abstand vom 
 
         this.polarDiagramFormulaText = this.sanitizer.bypassSecurityTrustHtml(`
 Trägt man $1/\\sqrt{\\Theta}$ für Achsen auf, die alle in einer Ebene liegen, ergibt sich der Schnitt des
-<a data-glossary="inertia-ellipsoid" class="glossary-link">Trägheitsellipsoids</a> mit dieser Ebene, eine Ellipse.
+Trägheitsellipsoids mit dieser Ebene, eine Ellipse.
 Ihre längste und kürzeste Ausdehnung liegen in Richtung der
-<a data-glossary="principal-axis" class="glossary-link">Hauptachsen</a> dieser Ebene, und aus den Halbachsen $a$, $b$
+Hauptachsen dieser Ebene, und aus den Halbachsen $a$, $b$
 folgt $\\Theta_A = 1/a^2$, $\\Theta_B = 1/b^2$. Weil eine Achse unter $\\alpha$ und $\\alpha + 180°$ dieselbe ist,
 liefert jeder Messwert zwei gegenüberliegende Punkte.
         `);
