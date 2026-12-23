@@ -24,6 +24,17 @@ export const measureText1b = `
     durch die Ruhelage.
 `;
 
+// the offer of the unit „Fehlerfortpflanzung“ below it stands in the template: a way, not content, so not in the report
+export const measureText1c = `
+    <strong>Welche Größe bestimmt den Fehler?</strong> In $\\Theta = D^*\\,T^2/(4\\pi^2)$ steht die Schwingungsdauer im Quadrat: Ihr
+    relativer Fehler zählt doppelt, der von $D^*$ einfach
+    (<a data-glossary="error-propagation" class="glossary-link">Fehlerfortpflanzung</a>). Deshalb lohnt es sich, $T$ aus vielen
+    Schwingungen zu bestimmen. $D^*$ ist für alle Körper dasselbe: Sein Fehler verschiebt alle Trägheitsmomente gemeinsam und
+    ändert ihre Verhältnisse nicht.<br><br>
+    Die Formel für das Rad als Pendel ist dagegen eine Differenz, und $m$ und $z$ stehen in beiden Gliedern. Dafür gilt die einfache Regel
+    mit den Exponenten nicht; dort brauchen Sie das volle Fehlerfortpflanzungsgesetz.
+`;
+
 
 // ── Page 2: Freie Simulation ───────────────────────────────────────────────
 

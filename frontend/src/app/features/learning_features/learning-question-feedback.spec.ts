@@ -257,8 +257,9 @@ describe('learning-question data', () => {
                 expect(s).not.toMatch(/\\frac\{r\s*R\s*m\s*g\}\{a\}|R\s*m\s*g\s*\/\s*a|-\s*m\s*r\^2/);
                 expect(s).not.toMatch(/T\^2\s*g\s*z\s*m|-\s*m\s*z\^2/);
             }
-            expect(all).toContain('Gl. 2.7 der Anleitung');
-            expect(all).toContain('Gl. 2.8 der Anleitung');
+            // p6 names both as the protocol's task, without showing them
+            expect(all).toMatch(/Formel der Anleitung für \$\\\\?Theta\$ zusammenzusetzen, ist Ihre Aufgabe im Protokoll/);
+            expect(all).toMatch(/Formel der Anleitung für \$\\\\?Theta\$ leiten Sie im Protokoll her/);
         });
 
         it('does not answer footnote 2 (D* to the right and to the left)', () => {

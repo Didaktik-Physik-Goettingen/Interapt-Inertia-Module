@@ -52,7 +52,7 @@ export const question3: MultipleChoiceQuestion = {
     ],
     correctAnswers: ['answer1', 'answer2', 'answer3'],
     containerId: 'question3-container',
-    successMessage: 'Drei Gleichungen für drei Unbekannte: $F$, $\\alpha$ und $a_m$, dazu $a_m = \\alpha\\,r$. Zusammengesetzt ergeben sie Gl. 2.7; das ist Ihre Aufgabe im Protokoll.',
+    successMessage: 'Drei Gleichungen für drei Unbekannte: $F$, $\\alpha$ und $a_m$, dazu $a_m = \\alpha\\,r$. Zusammengesetzt ergeben sie die Formel der Anleitung für $\\Theta$; das ist Ihre Aufgabe im Protokoll.',
     incorrectMessage: 'Prüfen Sie jede Gleichung: Welche Kraft wirkt an welchem Hebelarm, und welche Beschleunigung gehört zu welchem Radius?',
     incompleteMessage: 'Prüfen Sie jede Gleichung: Welche Kraft wirkt an welchem Hebelarm, und welche Beschleunigung gehört zu welchem Radius?',
     answerFeedback: {

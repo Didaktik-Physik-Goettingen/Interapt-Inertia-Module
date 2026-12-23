@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { QuestionBlock } from '../../../shared/evaluation/question-block/question-block';
 import { SimEmbed } from '../../../shared/sim-embed/sim-embed';
+import { openErrorUnit } from '../../../core/services/error-unit';
 import { LearningPage } from '../learning-page';
 import * as content from './p7-measurement-content';
 import * as questions from './p7-measurement-questions';
@@ -20,4 +21,5 @@ export class P7Measurement extends LearningPage {
     protected readonly content = content;
     readonly questions = questions;
     readonly q = questions;
+    readonly openErrorUnit = openErrorUnit;
 }

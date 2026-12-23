@@ -52,7 +52,7 @@ sim.version                                     // the simulation release the de
             │
             └── features/
                 ├── home/                       // start page
-                ├── glossary/ glossary_features/// 14 terms, one component each, registry glossary-terms.ts
+                ├── glossary/ glossary_features/// 15 terms, one component each, registry glossary-terms.ts
                 ├── learning_features/          // p1–p8; learning-page.ts: what every page does
                 ├── target_features/            // tar-inertia: Offene Stellen and the Lernpfad
                 └── dev/                        // /dev/sims: every embed on one page (dev mode only)

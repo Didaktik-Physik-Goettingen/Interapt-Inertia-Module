@@ -14,6 +14,12 @@
                 </div>
                 <app-question [questionId]="q.question1.questionId" [def]="q.question1" (answered)="onAnswered('question1', $event)" />
                 <app-question [questionId]="q.question2.questionId" [def]="q.question2" (answered)="onAnswered('question2', $event)" />
+                <div [innerHTML]="html['measureText1c']"></div>
+                <div class="optional-offer">
+                    <p>Wie sich die Fehler der Messgrößen auf das Ergebnis übertragen, zeigt eine kurze Lerneinheit. Sie ist optional
+                       und öffnet sich in einem neuen Tab; diese Seite bleibt offen.</p>
+                    <button class="btn btn-quiet" (click)="openErrorUnit()">Zur Fehlerfortpflanzung →</button>
+                </div>
             }
 
             @if (page() === 2) {

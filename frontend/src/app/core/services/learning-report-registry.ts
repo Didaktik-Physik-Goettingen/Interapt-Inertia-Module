@@ -257,6 +257,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
             { type: 'text', html: p7.measureText1b, style: 'lamp' },
             { type: 'question', questionId: 'p7-measurement-1-sorgfalt' },
             { type: 'question', questionId: 'p7-measurement-2-tischchen' },
+            { type: 'text', html: p7.measureText1c },
         ],
     },
     {

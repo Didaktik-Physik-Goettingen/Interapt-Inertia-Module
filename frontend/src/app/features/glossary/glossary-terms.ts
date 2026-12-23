@@ -14,6 +14,7 @@ import { PrincipalMoment } from '../glossary_features/principal-moment/principal
 import { Torque } from '../glossary_features/torque/torque';
 import { TorsionConstant } from '../glossary_features/torsion-constant/torsion-constant';
 import { TorsionalOscillation } from '../glossary_features/torsional-oscillation/torsional-oscillation';
+import { ErrorPropagation } from '../glossary_features/error-propagation/error-propagation';
 
 
 
@@ -41,6 +42,12 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
         title: 'Drehschwingung',
         definition: 'Die Schwingung eines Körpers um eine Achse, angetrieben vom rücktreibenden Drehmoment einer Feder. Ihre Schwingungsdauer ist T = 2π√(Θ/D*).',
         component: TorsionalOscillation,
+    },
+    {
+        slug: 'error-propagation',
+        title: 'Fehlerfortpflanzung',
+        definition: 'Wie sich die Fehler der Messgrößen auf ein berechnetes Ergebnis übertragen: Steigung mal Fehler, für jede Größe, quadratisch addiert. Bei Potenzen multipliziert der Exponent den relativen Fehler.',
+        component: ErrorPropagation,
     },
     {
         slug: 'principal-axis',

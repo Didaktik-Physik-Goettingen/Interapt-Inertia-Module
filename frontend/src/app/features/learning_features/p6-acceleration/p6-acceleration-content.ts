@@ -24,8 +24,8 @@ export const accelText1c = `
 
 export const accelText1d = `
     <strong>Die Fadenkraft ist kleiner als die Gewichtskraft</strong>, solange die Masse beschleunigt fällt. Wäre $F = m\\,g$,
-    hinge die Masse im Gleichgewicht und fiele gar nicht schneller. Diese drei Gleichungen zur Formel für $\\Theta$
-    (Gl. 2.7 der Anleitung) zusammenzusetzen, ist Ihre Aufgabe im Protokoll.
+    hinge die Masse im Gleichgewicht und fiele gar nicht schneller. Diese drei Gleichungen zur
+    Formel der Anleitung für $\\Theta$ zusammenzusetzen, ist Ihre Aufgabe im Protokoll.
 `;
 
 
@@ -78,7 +78,7 @@ export const accelText3b = `
             Stellung und schwächt es in der gegenüberliegenden; aus beiden Messungen zusammen hebt sich ihr Einfluss in erster
             Näherung heraus.</li>
     </ul>
-    Die Formel für $\\Theta$ (Gl. 2.8 der Anleitung) leiten Sie im Protokoll her und vergleichen das Ergebnis mit dem aus
+    Die Formel der Anleitung für $\\Theta$ leiten Sie im Protokoll her und vergleichen das Ergebnis mit dem aus
     den Zeitmarken.
 `;
 

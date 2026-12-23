@@ -3,7 +3,7 @@
 export const ellipsoidText1a = `
     Bisher drehte sich der Körper um eine feste Achse, und $L = \\Theta\\,\\omega$ war eine Gleichung zwischen Zahlen. Allgemein
     sind Drehimpuls $\\vec L = \\sum_i \\vec r_i \\times \\vec p_i$ und Winkelgeschwindigkeit $\\vec\\omega$ Vektoren, und mit
-    $\\vec v_i = \\vec\\omega\\times\\vec r_i$ (Gl. 2.3 der Anleitung) folgt für jede Komponente von $\\vec L$ ein linearer
+    $\\vec v_i = \\vec\\omega\\times\\vec r_i$ folgt für jede Komponente von $\\vec L$ ein linearer
     Ausdruck in allen drei Komponenten von $\\vec\\omega$. Die neun Koeffizienten bilden den
     <a data-glossary="inertia-tensor" class="glossary-link">Trägheitstensor</a>. $\\vec L$ und $\\vec\\omega$ zeigen deshalb im
     Allgemeinen nicht in dieselbe Richtung.
@@ -12,7 +12,7 @@ export const ellipsoidText1a = `
 export const ellipsoidText1b = `
     Jeder starre Körper hat aber drei aufeinander senkrechte Richtungen, die
     <a data-glossary="principal-axis" class="glossary-link">Hauptträgheitsachsen</a> $A$, $B$, $C$. Dreht er sich um eine
-    von ihnen, sind $\\vec L$ und $\\vec\\omega$ parallel. In Komponenten längs dieser Achsen (Gl. 2.4):
+    von ihnen, sind $\\vec L$ und $\\vec\\omega$ parallel. In Komponenten längs dieser Achsen:
     $$L_A = \\Theta_A\\,\\omega_A ,\\qquad L_B = \\Theta_B\\,\\omega_B ,\\qquad L_C = \\Theta_C\\,\\omega_C .$$
     $\\Theta_A$, $\\Theta_B$, $\\Theta_C$ sind die <a data-glossary="principal-moment" class="glossary-link">Hauptträgheitsmomente</a>.
     Sie legen das Trägheitsmoment um <em>jede</em> Achse durch den Schwerpunkt fest: Bildet die Achse die Winkel
@@ -35,7 +35,7 @@ export const ellipsoidText2a = `
     $x = \\cos\\alpha/\\sqrt\\Theta$ usw. wird aus der Formel oben
     $$\\Theta_A\\,x^2 + \\Theta_B\\,y^2 + \\Theta_C\\,z^2 = 1 ,$$
     die Gleichung eines Ellipsoids mit den Halbachsen $1/\\sqrt{\\Theta_A}$, $1/\\sqrt{\\Theta_B}$, $1/\\sqrt{\\Theta_C}$
-    längs der Hauptachsen. Die Anleitung schreibt dasselbe in Gl. 2.5–2.6 für den ebenen Fall auf.
+    längs der Hauptachsen. Die Anleitung schreibt dasselbe für den ebenen Fall auf.
 `;
 
 export const ellipsoidText2b = `
@@ -91,7 +91,7 @@ export const ellipsoidText4b = `
 
 export const ellipsoidText4c = `
     Die Punkte liegen auf dem Schnitt des Ellipsoids mit der Ebene der Achsen, einer Ellipse
-    $\\xi^2/a^2 + \\eta^2/b^2 = 1$ (Gl. 2.6). Ihre Halbachsen $a$ und $b$ liegen in Richtung der Hauptachsen $A$ und $B$, und
+    $\\xi^2/a^2 + \\eta^2/b^2 = 1$. Ihre Halbachsen $a$ und $b$ liegen in Richtung der Hauptachsen $A$ und $B$, und
     es gilt $\\Theta_A = 1/a^2$, $\\Theta_B = 1/b^2$. Da eine Achse unter $\\alpha$ und unter $\\alpha + 180°$ dieselbe ist,
     ergänzen die um 180° gedrehten Punkte die zweite Hälfte der Ellipse.
 `;
