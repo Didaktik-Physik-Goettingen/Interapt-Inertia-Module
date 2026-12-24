@@ -97,10 +97,10 @@ export const PAGE_REGISTRY: PageDefinition[] = [
         ],
     },
 
-    // ── 3: Drehschwingungen ───────────────────────────────────────────────
+    // ── 3: Teil A: Drehschwingungen ────────────────────────────────────────
     {
         route: '/learning/p3-torsion', page: 1,
-        title: '[3] Drehschwingungen', subtitle: 'Die Winkelrichtgröße',
+        title: '[3] Teil A: Drehschwingungen', subtitle: 'Die Winkelrichtgröße',
         blocks: [
             { type: 'text', html: p3.torsionText1a },
             { type: 'image', src: 'assets/images/p3_torsion/winkelrichtgroesse.svg', alt: 'Statische Messung der Winkelrichtgröße mit Scheibe und Gewicht', caption: p3.torsionText1b },
@@ -113,7 +113,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     },
     {
         route: '/learning/p3-torsion', page: 2,
-        title: '[3] Drehschwingungen', subtitle: 'Schwingungsdauer und Trägheitsmoment',
+        title: '[3] Teil A: Drehschwingungen', subtitle: 'Schwingungsdauer und Trägheitsmoment',
         blocks: [
             { type: 'text', html: p3.torsionText2a },
             { type: 'text', html: p3.torsionText2b, style: 'lamp' },
@@ -126,7 +126,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     },
     {
         route: '/learning/p3-torsion', page: 3,
-        title: '[3] Drehschwingungen', subtitle: 'Messen mit dem Drehgestell',
+        title: '[3] Teil A: Drehschwingungen', subtitle: 'Messen mit dem Drehgestell',
         blocks: [
             { type: 'text', html: p3.torsionText3a },
             { type: 'text', html: p3.torsionText3b },
@@ -139,7 +139,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     // ── 3a: Der Satz von Steiner ──────────────────────────────────────────
     {
         route: '/learning/p4-steiner', page: 1,
-        title: '[3] Drehschwingungen: Der Satz von Steiner', subtitle: 'Achse durch den Schwerpunkt',
+        title: '[3] Teil A: Der Satz von Steiner', subtitle: 'Achse durch den Schwerpunkt',
         blocks: [
             { type: 'text', html: p4.steinerText1a },
             { type: 'image', src: 'assets/images/p4_steiner/steiner.svg', alt: 'Körper mit Schwerpunkt S und zwei parallelen Achsen im Abstand d', caption: p4.steinerText1b },
@@ -151,7 +151,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     },
     {
         route: '/learning/p4-steiner', page: 2,
-        title: '[3] Drehschwingungen: Der Satz von Steiner', subtitle: 'Parallele Achsen',
+        title: '[3] Teil A: Der Satz von Steiner', subtitle: 'Parallele Achsen',
         blocks: [
             { type: 'text', html: p4.steinerText2a },
             { type: 'text', html: p4.steinerText2b },
@@ -161,10 +161,10 @@ export const PAGE_REGISTRY: PageDefinition[] = [
         ],
     },
 
-    // ── 4: Das Trägheitsellipsoid ─────────────────────────────────────────
+    // ── 3: Teil A: Das Trägheitsellipsoid ────────────────────────────────
     {
         route: '/learning/p5-ellipsoid', page: 1,
-        title: '[4] Das Trägheitsellipsoid', subtitle: 'Trägheitsmoment und Richtung',
+        title: '[3] Teil A: Das Trägheitsellipsoid', subtitle: 'Trägheitsmoment und Richtung',
         blocks: [
             { type: 'text', html: p5.ellipsoidText1a },
             { type: 'text', html: p5.ellipsoidText1b },
@@ -175,7 +175,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     },
     {
         route: '/learning/p5-ellipsoid', page: 2,
-        title: '[4] Das Trägheitsellipsoid', subtitle: 'Das Ellipsoid',
+        title: '[3] Teil A: Das Trägheitsellipsoid', subtitle: 'Das Ellipsoid',
         blocks: [
             { type: 'text', html: p5.ellipsoidText2a },
             { type: 'text', html: p5.ellipsoidText2b },
@@ -186,7 +186,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     },
     {
         route: '/learning/p5-ellipsoid', page: 3,
-        title: '[4] Das Trägheitsellipsoid', subtitle: 'Erwartung: der Würfel',
+        title: '[3] Teil A: Das Trägheitsellipsoid', subtitle: 'Erwartung: der Würfel',
         blocks: [
             { type: 'text', html: p5.ellipsoidText3a },
             { type: 'question', questionId: 'p5-ellipsoid-5-erwartung-wuerfel' },
@@ -197,7 +197,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     },
     {
         route: '/learning/p5-ellipsoid', page: 4,
-        title: '[4] Das Trägheitsellipsoid', subtitle: 'Das Polardiagramm',
+        title: '[3] Teil A: Das Trägheitsellipsoid', subtitle: 'Das Polardiagramm',
         blocks: [
             { type: 'text', html: p5.ellipsoidText4a },
             { type: 'image', src: 'assets/images/p5_ellipsoid/polardiagramm.svg', alt: 'Polardiagramm von 1/√Θ eines erfundenen Körpers mit Ellipse und Halbachsen', caption: p5.ellipsoidText4b },
@@ -210,10 +210,10 @@ export const PAGE_REGISTRY: PageDefinition[] = [
         ],
     },
 
-    // ── 5: Winkelbeschleunigung ───────────────────────────────────
+    // ── 4: Teil B: Winkelbeschleunigung ───────────────────────────────────
     {
         route: '/learning/p6-acceleration', page: 1,
-        title: '[5] Winkelbeschleunigung', subtitle: 'Drehmoment und Winkelbeschleunigung',
+        title: '[4] Teil B: Winkelbeschleunigung', subtitle: 'Drehmoment und Winkelbeschleunigung',
         blocks: [
             { type: 'text', html: p6.accelText1a },
             { type: 'image', src: 'assets/images/p6_acceleration/kraefte.svg', alt: 'Kräfte an Masse und Rad in Teil B', caption: p6.accelText1b },
@@ -226,7 +226,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     },
     {
         route: '/learning/p6-acceleration', page: 2,
-        title: '[5] Winkelbeschleunigung', subtitle: 'Der Papierstreifen',
+        title: '[4] Teil B: Winkelbeschleunigung', subtitle: 'Der Papierstreifen',
         blocks: [
             { type: 'text', html: p6.accelText2a },
             { type: 'text', html: p6.accelText2b },
@@ -238,7 +238,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     },
     {
         route: '/learning/p6-acceleration', page: 3,
-        title: '[5] Winkelbeschleunigung', subtitle: 'Das Rad als Pendel',
+        title: '[4] Teil B: Winkelbeschleunigung', subtitle: 'Das Rad als Pendel',
         blocks: [
             { type: 'text', html: p6.accelText3a },
             { type: 'text', html: p6.accelText3b },

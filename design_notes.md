@@ -9,7 +9,7 @@ Built with Claude for Carlo (physics education group, Göttingen), 2026-12-10: t
 
 Phases 1–5 of the plan are built and tested locally, plus parts of 6: the module's unit tests (377), the simulation's physics tests (25 NUnit, also run inside Unity with the precession's 17), a web build of the simulation (`Builds/InertiaWeb`, 15 MB, in the module's `frontend/public/sim/` from a local zip), and every simulation page in headless Chrome against that build, with its gate. **Not done:** phase 0 (Carlo's decisions D1–D10 and the lab facts L1–L8: section 6 lists how each was settled for now), Carlo's check of the scene in the editor (the Unity repo's working agreement: every scene step is accepted on screenshots), a release of the simulation (`inertia-sim-v1.0.0` in `sim.version` does not exist yet, so the deploy would stop at the fetch), tracking against the database, the hidden deploy (no remote yet) and the release.
 
-Eight chapters on eight routes (Drehschwingungen with the Satz von Steiner as sub-chapter), 22 sub-pages, 45 retryable questions, 15 glossary terms, 9 simulation embeds, 8 generated figures and one photo.
+Four numbered chapters, Messstrategie and Vertiefung on eight routes (Teil A with the Satz von Steiner and the Trägheitsellipsoid as sub-chapters), 22 sub-pages, 45 retryable questions, 15 glossary terms, 9 simulation embeds, 8 generated figures and one photo.
 
 **Not released:** no card in the portal's `index.html`, `modul: ""` stays for Versuch 2 in `index-m.html`; reachable at `/inertia/` and as `login/?next=inertia` (the login page lists it under `MODULES`, devPort 4203).
 
@@ -21,6 +21,7 @@ Eight chapters on eight routes (Drehschwingungen with the Satz von Steiner as su
 | Decision | Why |
 |---|---|
 | **One linear path, no strands, no decision pages, no scored tests** (as precession; D10 as recommended) | One experiment and one research question (does a 3D tool carry over to a second topic; do linked modules help). Room is left for Versuch 1 as a second strand: the torsion chapter (p3) says nothing that is only true of Versuch 2's apparatus beyond the carrier and the disc of the static measurement. |
+| **Four numbered chapters that follow the experiment** (Carlo, 2026-12-24) | Five were a lot. The ellipsoid belongs to Teil A in the lab (the Tischchen's oscillation periods in 15° steps give the polar diagram), and like the Satz von Steiner it says how Θ changes with the axis, shifted or tilted. So both are sub-chapters of „Teil A: Drehschwingungen“, as Präzession and Nutation are of precession's Der Kreisel, and „Teil B: Winkelbeschleunigung“ is number 4. Not three: Das Trägheitsmoment is the basis of both parts. Routes, page order, IDs and effort units are unchanged. |
 | **The frame from the diffusion module, the Unity embedding from precession** | The plan says "copy precession". Diffusion is precession's frame plus two things worth having: `LearningPage` (sub-pages, MathJax, links, tracking, the effort pop-up and the way on, written once instead of per page) and `QuestionBlock` (one template line per question). Its canvas simulation was replaced by precession's `SimEmbed`, `SimPanel`, `SimGateService`, `fetch-sim.sh` and `sim.version`. Section 7 lists what differs from both. |
 | **Everything visual in Unity** (Carlo, 2026-12-10) | Part A (bodies, axis, ellipsoid, torsion, Steiner, the polar plot) and Part B (wheel, falling mass, time marks, the flat strip) are one Unity simulation (`Assets/Inertia/`, its own build and release). The only drawing on the page is the plot of the student's own picked marks on p6 (below). |
 | **Generic bodies, never the lab's** | Sizes and masses are the simulation's own (`BodyCatalog.cs`), chosen so the periods fall in the lab's range of about 0.7–3 s with D* ≈ 0.018 N m/rad (L4). Θ is never shown in SI units: only as a period (the stopwatch), a radius, a relative value (Θ/Θ_S) or a polar plot without a scale. |
@@ -51,10 +52,10 @@ Eight chapters on eight routes (Drehschwingungen with the Satz von Steiner as su
 |---|---|---|---|---|
 | 1 | `p1-setup` | Einstieg: Versuchsaufbau | Einführung · Komponenten · Messprogramm | — |
 | 2 ★ | `p2-inertia` | Das Trägheitsmoment | Masse der Drehbewegung · Es kommt auf die Achse an · Vom Massenpunkt zum Körper | `p2-axes` |
-| 3 | `p3-torsion` | Drehschwingungen | Die Winkelrichtgröße · Schwingungsdauer und Trägheitsmoment · Messen mit dem Drehgestell | `p3-torsion` |
-| 3a ★ | `p4-steiner` | Der Satz von Steiner (sub-chapter) | Achse durch den Schwerpunkt · Parallele Achsen | `p4-steiner` |
-| 4 ★ | `p5-ellipsoid` | Das Trägheitsellipsoid | Trägheitsmoment und Richtung · Das Ellipsoid · Erwartung: der Würfel · Das Polardiagramm | `p5-ellipsoid`, `p5-cube`, `p5-polar` |
-| 5 ★ | `p6-acceleration` | Winkelbeschleunigung | Drehmoment und Winkelbeschleunigung · Der Papierstreifen · Das Rad als Pendel | `p6-strip` |
+| 3 | `p3-torsion` | Teil A: Drehschwingungen | Die Winkelrichtgröße · Schwingungsdauer und Trägheitsmoment · Messen mit dem Drehgestell | `p3-torsion` |
+| · ★ | `p4-steiner` | Der Satz von Steiner (sub-chapter) | Achse durch den Schwerpunkt · Parallele Achsen | `p4-steiner` |
+| · ★ | `p5-ellipsoid` | Das Trägheitsellipsoid (sub-chapter) | Trägheitsmoment und Richtung · Das Ellipsoid · Erwartung: der Würfel · Das Polardiagramm | `p5-ellipsoid`, `p5-cube`, `p5-polar` |
+| 4 ★ | `p6-acceleration` | Teil B: Winkelbeschleunigung | Drehmoment und Winkelbeschleunigung · Der Papierstreifen · Das Rad als Pendel | `p6-strip` |
 | ⏱ | `p7-measurement` | Messstrategie | Ablauf und Sorgfalt · Freie Simulation | `free-lab` |
 | 🔍 ★ | `p8-outlook` | Vertiefung: Der Kreisel | Drehimpuls und Winkelgeschwindigkeit · Das Rad des Kreisels | `p8-l-omega` |
 | — | `target/tar-inertia` | Abschluss | Offene Stellen · Lernpfad | — |

@@ -16,7 +16,7 @@ import * as questions from './p7-measurement-questions';
 export class P7Measurement extends LearningPage {
     readonly moduleId = 'p7-measurement-module';
     readonly pageCount = 2;
-    readonly back = { route: '/learning/p6-acceleration', page: '3', label: 'Zurück zur Winkelbeschleunigung' };
+    readonly back = { route: '/learning/p6-acceleration', page: '3', label: 'Zurück zu Teil B' };
     readonly forward = { route: '/learning/p8-outlook', label: 'Weiter zur Vertiefung' };
     protected readonly content = content;
     readonly questions = questions;

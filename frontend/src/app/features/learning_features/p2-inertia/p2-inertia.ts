@@ -15,7 +15,7 @@ export class P2Inertia extends LearningPage {
     readonly moduleId = 'p2-inertia-module';
     readonly pageCount = 3;
     readonly back = { route: '/learning/p1-setup', page: '3', label: 'Zurück zum Versuchsaufbau' };
-    readonly forward = { route: '/learning/p3-torsion', label: 'Weiter zu den Drehschwingungen' };
+    readonly forward = { route: '/learning/p3-torsion', label: 'Weiter zu Teil A' };
     override readonly effortUnit = 'p2-inertia';
     protected readonly content = content;
     readonly questions = questions;

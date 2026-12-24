@@ -7,6 +7,6 @@ export const EFFORT_UNITS: Record<string, string> = {
     'p2-inertia': 'Das Trägheitsmoment',
     'p4-steiner': 'Drehschwingungen und Satz von Steiner',
     'p5-ellipsoid': 'Das Trägheitsellipsoid',
-    'p6-acceleration': 'Winkelbeschleunigung',
+    'p6-acceleration': 'Teil B: Winkelbeschleunigung',
     'p8-outlook': 'Vertiefung: Der Kreisel',
 };

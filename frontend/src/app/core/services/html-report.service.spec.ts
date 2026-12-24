@@ -18,7 +18,7 @@ describe('downloaded learning report', () => {
         const data: SummaryData = {
             sessionId: 'student', generatedAt: new Date(0).toISOString(), learningQuestions: [], tests: [],
             pageVisits: [{ page: '/learning/p5-ellipsoid?page=4', label: 'Das Polardiagramm', durationSeconds: 10 }],
-            marks: [{ label: '[4] Das Trägheitsellipsoid (4/4)', marks: [{
+            marks: [{ label: '[3] Teil A: Das Trägheitsellipsoid (4/4)', marks: [{
                 id: 'm1', kind: 'unclear', route: '/learning/p5-ellipsoid', page: '4', createdAt: 0, resolvedAt: null,
                 anchor: { exact: 'Ihre Halbachsen $a$ und $b$ liegen', prefix: '', suffix: '', pos: 0 },
             }, {

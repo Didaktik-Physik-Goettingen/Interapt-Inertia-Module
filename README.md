@@ -139,15 +139,15 @@ Conventions: routes `learning/p<n>-<name>`, tracking IDs `p<n>-<name>-module`, q
 |---|---|---|---|---|---|
 | 1 | `p1-setup` | Einstieg: Versuchsaufbau | Einführung · Komponenten · Messprogramm | — | 5 |
 | 2 ★ | `p2-inertia` | Das Trägheitsmoment | Masse der Drehbewegung · Es kommt auf die Achse an · Vom Massenpunkt zum Körper | `p2-axes` | 6 |
-| 3 | `p3-torsion` | Drehschwingungen | Die Winkelrichtgröße · Schwingungsdauer und Trägheitsmoment · Messen mit dem Drehgestell | `p3-torsion` | 7 |
-| 3a ★ | `p4-steiner` | Der Satz von Steiner | Achse durch den Schwerpunkt · Parallele Achsen | `p4-steiner` | 4 |
-| 4 ★ | `p5-ellipsoid` | Das Trägheitsellipsoid | Trägheitsmoment und Richtung · Das Ellipsoid · Erwartung: der Würfel · Das Polardiagramm | `p5-ellipsoid`, `p5-cube`, `p5-polar` | 9 |
-| 5 ★ | `p6-acceleration` | Winkelbeschleunigung | Drehmoment und Winkelbeschleunigung · Der Papierstreifen · Das Rad als Pendel | `p6-strip` | 8 |
+| 3 | `p3-torsion` | Teil A: Drehschwingungen | Die Winkelrichtgröße · Schwingungsdauer und Trägheitsmoment · Messen mit dem Drehgestell | `p3-torsion` | 7 |
+| · ★ | `p4-steiner` | Der Satz von Steiner | Achse durch den Schwerpunkt · Parallele Achsen | `p4-steiner` | 4 |
+| · ★ | `p5-ellipsoid` | Das Trägheitsellipsoid | Trägheitsmoment und Richtung · Das Ellipsoid · Erwartung: der Würfel · Das Polardiagramm | `p5-ellipsoid`, `p5-cube`, `p5-polar` | 9 |
+| 4 ★ | `p6-acceleration` | Teil B: Winkelbeschleunigung | Drehmoment und Winkelbeschleunigung · Der Papierstreifen · Das Rad als Pendel | `p6-strip` | 8 |
 | ⏱ | `p7-measurement` | Messstrategie | Ablauf und Sorgfalt · Freie Simulation | `free-lab` | 2 |
 | 🔍 ★ | `p8-outlook` | Vertiefung: Der Kreisel | Drehimpuls und Winkelgeschwindigkeit · Das Rad des Kreisels | `p8-l-omega` | 4 |
 | — | `target/tar-inertia` | Abschluss | Offene Stellen · Lernpfad | — | — |
 
-★ effort rating after the chapter (p3 and p4 together, at the end of p4). 45 questions: single and multiple choice and one labelling task (`p1-setup-2-rad-beschriften`).
+· is a sub-chapter of Teil A. ★ effort rating after the chapter (p3 and p4 together, at the end of p4). 45 questions: single and multiple choice and one labelling task (`p1-setup-2-rad-beschriften`).
 
 ### Glossary
 

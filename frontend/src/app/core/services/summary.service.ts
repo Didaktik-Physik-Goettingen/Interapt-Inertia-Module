@@ -67,10 +67,10 @@ export class SummaryService {
     private readonly MODULE_LABELS: Record<string, string> = {
         'p1-setup-module':                      '[1] Einstieg: Versuchsaufbau',
         'p2-inertia-module':                    '[2] Das Trägheitsmoment',
-        'p3-torsion-module':                    '[3] Drehschwingungen',
-        'p4-steiner-module':                    '[3] Drehschwingungen: Der Satz von Steiner',
-        'p5-ellipsoid-module':                  '[4] Das Trägheitsellipsoid',
-        'p6-acceleration-module':               '[5] Winkelbeschleunigung',
+        'p3-torsion-module':                    '[3] Teil A: Drehschwingungen',
+        'p4-steiner-module':                    '[3] Teil A: Der Satz von Steiner',
+        'p5-ellipsoid-module':                  '[3] Teil A: Das Trägheitsellipsoid',
+        'p6-acceleration-module':               '[4] Teil B: Winkelbeschleunigung',
         'p7-measurement-module':                'Messstrategie',
         'p8-outlook-module':                    'Vertiefung: Der Kreisel',
     };
@@ -97,10 +97,10 @@ export class SummaryService {
         '/':                                                            'Startseite: Trägheitsmoment',
         '/learning/p1-setup':                                           '[1] Einstieg: Versuchsaufbau',
         '/learning/p2-inertia':                                         '[2] Das Trägheitsmoment',
-        '/learning/p3-torsion':                                         '[3] Drehschwingungen',
-        '/learning/p4-steiner':                                         '[3] Drehschwingungen: Der Satz von Steiner',
-        '/learning/p5-ellipsoid':                                       '[4] Das Trägheitsellipsoid',
-        '/learning/p6-acceleration':                                    '[5] Winkelbeschleunigung',
+        '/learning/p3-torsion':                                         '[3] Teil A: Drehschwingungen',
+        '/learning/p4-steiner':                                         '[3] Teil A: Der Satz von Steiner',
+        '/learning/p5-ellipsoid':                                       '[3] Teil A: Das Trägheitsellipsoid',
+        '/learning/p6-acceleration':                                    '[4] Teil B: Winkelbeschleunigung',
         '/learning/p7-measurement':                                     'Messstrategie',
         '/learning/p8-outlook':                                         'Vertiefung: Der Kreisel',
 
@@ -115,7 +115,7 @@ export class SummaryService {
     ) {}
 
 
-    // '[3] Drehschwingungen (2/3)'; the page number as the nav counts it
+    // '[3] Teil A: Drehschwingungen (2/3)'; the page number as the nav counts it
     pageLabel(route: string, page: string | null): string {
         const pageNum = page ?? (this.PAGE_TOTALS[route] !== undefined ? '1' : null);
         const baseLabel = this.PAGE_LABELS[route] ?? route;
