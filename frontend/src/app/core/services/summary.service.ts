@@ -68,11 +68,11 @@ export class SummaryService {
         'p1-setup-module':                      '[1] Einstieg: Versuchsaufbau',
         'p2-inertia-module':                    '[2] Das Trägheitsmoment',
         'p3-torsion-module':                    '[3] Drehschwingungen',
-        'p4-steiner-module':                    '[3a] Der Satz von Steiner',
+        'p4-steiner-module':                    '[3] Drehschwingungen: Der Satz von Steiner',
         'p5-ellipsoid-module':                  '[4] Das Trägheitsellipsoid',
-        'p6-acceleration-module':               '[5] Teil B: Winkelbeschleunigung',
+        'p6-acceleration-module':               '[5] Winkelbeschleunigung',
         'p7-measurement-module':                'Messstrategie',
-        'p8-outlook-module':                    'Vom Ellipsoid zum Kreisel',
+        'p8-outlook-module':                    'Vertiefung: Der Kreisel',
     };
 
     private readonly TEST_LABELS: Record<string, string> = {
@@ -98,11 +98,11 @@ export class SummaryService {
         '/learning/p1-setup':                                           '[1] Einstieg: Versuchsaufbau',
         '/learning/p2-inertia':                                         '[2] Das Trägheitsmoment',
         '/learning/p3-torsion':                                         '[3] Drehschwingungen',
-        '/learning/p4-steiner':                                         '[3a] Der Satz von Steiner',
+        '/learning/p4-steiner':                                         '[3] Drehschwingungen: Der Satz von Steiner',
         '/learning/p5-ellipsoid':                                       '[4] Das Trägheitsellipsoid',
-        '/learning/p6-acceleration':                                    '[5] Teil B: Winkelbeschleunigung',
+        '/learning/p6-acceleration':                                    '[5] Winkelbeschleunigung',
         '/learning/p7-measurement':                                     'Messstrategie',
-        '/learning/p8-outlook':                                         'Vom Ellipsoid zum Kreisel',
+        '/learning/p8-outlook':                                         'Vertiefung: Der Kreisel',
 
         '/target/tar-inertia':                                          '[Tar] Abschluss Trägheitsmoment',
     };

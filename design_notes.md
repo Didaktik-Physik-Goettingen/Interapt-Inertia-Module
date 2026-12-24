@@ -54,9 +54,9 @@ Eight chapters on eight routes (Drehschwingungen with the Satz von Steiner as su
 | 3 | `p3-torsion` | Drehschwingungen | Die Winkelrichtgröße · Schwingungsdauer und Trägheitsmoment · Messen mit dem Drehgestell | `p3-torsion` |
 | 3a ★ | `p4-steiner` | Der Satz von Steiner (sub-chapter) | Achse durch den Schwerpunkt · Parallele Achsen | `p4-steiner` |
 | 4 ★ | `p5-ellipsoid` | Das Trägheitsellipsoid | Trägheitsmoment und Richtung · Das Ellipsoid · Erwartung: der Würfel · Das Polardiagramm | `p5-ellipsoid`, `p5-cube`, `p5-polar` |
-| 5 ★ | `p6-acceleration` | Teil B: Winkelbeschleunigung | Drehmoment und Winkelbeschleunigung · Der Papierstreifen · Das Rad als Pendel | `p6-strip` |
+| 5 ★ | `p6-acceleration` | Winkelbeschleunigung | Drehmoment und Winkelbeschleunigung · Der Papierstreifen · Das Rad als Pendel | `p6-strip` |
 | ⏱ | `p7-measurement` | Messstrategie | Ablauf und Sorgfalt · Freie Simulation | `free-lab` |
-| 🌐 ★ | `p8-outlook` | Vom Ellipsoid zum Kreisel | Drehimpuls und Winkelgeschwindigkeit · Das Rad des Kreisels | `p8-l-omega` |
+| 🔍 ★ | `p8-outlook` | Vertiefung: Der Kreisel | Drehimpuls und Winkelgeschwindigkeit · Das Rad des Kreisels | `p8-l-omega` |
 | — | `target/tar-inertia` | Abschluss | Offene Stellen · Lernpfad | — |
 
 ★ effort rating: p2; p3 and p4 together, asked at the end of p4 (unit `p4-steiner`); p5; p6; p8. Not rated: p1 and p7, the rule of the other modules. Differences from the plan's page list: p1 page 1 has no video (L6 open) and page 2 shows the portal's photo, a labelled schema of the Drehgestell and a labelling task for Part B; p1's measuring programme is a list, not a figure; 45 questions instead of the plan's 30–35.

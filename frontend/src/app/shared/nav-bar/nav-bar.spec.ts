@@ -89,10 +89,10 @@ describe('NavBar', () => {
         expect(row('Einstieg').textContent).not.toContain('1.');
     });
 
-    it('draws the stopwatch and the globe in place of a number', async () => {
+    it('draws the stopwatch and the magnifier in place of a number', async () => {
         await openAt('/learning/p5-ellipsoid?page=2');
         expect(row('Messstrategie').querySelector('.nav-marker svg')).not.toBeNull();
-        expect(row('Vom Ellipsoid zum Kreisel').querySelector('.nav-marker svg')).not.toBeNull();
+        expect(row('Vertiefung: Der Kreisel').querySelector('.nav-marker svg')).not.toBeNull();
     });
 
     it('opens everything in dev mode', async () => {

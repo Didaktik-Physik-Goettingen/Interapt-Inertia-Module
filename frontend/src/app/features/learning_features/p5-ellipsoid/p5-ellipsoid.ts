@@ -15,7 +15,7 @@ export class P5Ellipsoid extends LearningPage {
     readonly moduleId = 'p5-ellipsoid-module';
     readonly pageCount = 4;
     readonly back = { route: '/learning/p4-steiner', page: '2', label: 'Zurück zum Satz von Steiner' };
-    readonly forward = { route: '/learning/p6-acceleration', label: 'Weiter zu Teil B' };
+    readonly forward = { route: '/learning/p6-acceleration', label: 'Weiter zur Winkelbeschleunigung' };
     override readonly effortUnit = 'p5-ellipsoid';
     protected readonly content = content;
     readonly questions = questions;

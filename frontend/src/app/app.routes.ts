@@ -33,9 +33,9 @@ export const routes: Routes = [
     { path: 'learning/p3-torsion',         component: P3Torsion,           title: 'Drehschwingungen' },
     { path: 'learning/p4-steiner',         component: P4Steiner,           title: 'Der Satz von Steiner' },
     { path: 'learning/p5-ellipsoid',       component: P5Ellipsoid,         title: 'Das Trägheitsellipsoid' },
-    { path: 'learning/p6-acceleration',    component: P6Acceleration,      title: 'Teil B: Winkelbeschleunigung' },
+    { path: 'learning/p6-acceleration',    component: P6Acceleration,      title: 'Winkelbeschleunigung' },
     { path: 'learning/p7-measurement',     component: P7Measurement,       title: 'Messstrategie' },
-    { path: 'learning/p8-outlook',         component: P8Outlook,           title: 'Vom Ellipsoid zum Kreisel' },
+    { path: 'learning/p8-outlook',         component: P8Outlook,           title: 'Vertiefung: Der Kreisel' },
 
     // target pages
     { path: 'target/tar-inertia', component: TarInertia, title: 'Abschluss: Trägheitsmoment' },

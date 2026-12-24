@@ -139,7 +139,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     // ── 3a: Der Satz von Steiner ──────────────────────────────────────────
     {
         route: '/learning/p4-steiner', page: 1,
-        title: '[3a] Der Satz von Steiner', subtitle: 'Achse durch den Schwerpunkt',
+        title: '[3] Drehschwingungen: Der Satz von Steiner', subtitle: 'Achse durch den Schwerpunkt',
         blocks: [
             { type: 'text', html: p4.steinerText1a },
             { type: 'image', src: 'assets/images/p4_steiner/steiner.svg', alt: 'Körper mit Schwerpunkt S und zwei parallelen Achsen im Abstand d', caption: p4.steinerText1b },
@@ -151,7 +151,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     },
     {
         route: '/learning/p4-steiner', page: 2,
-        title: '[3a] Der Satz von Steiner', subtitle: 'Parallele Achsen',
+        title: '[3] Drehschwingungen: Der Satz von Steiner', subtitle: 'Parallele Achsen',
         blocks: [
             { type: 'text', html: p4.steinerText2a },
             { type: 'text', html: p4.steinerText2b },
@@ -210,10 +210,10 @@ export const PAGE_REGISTRY: PageDefinition[] = [
         ],
     },
 
-    // ── 5: Teil B: Winkelbeschleunigung ───────────────────────────────────
+    // ── 5: Winkelbeschleunigung ───────────────────────────────────
     {
         route: '/learning/p6-acceleration', page: 1,
-        title: '[5] Teil B: Winkelbeschleunigung', subtitle: 'Drehmoment und Winkelbeschleunigung',
+        title: '[5] Winkelbeschleunigung', subtitle: 'Drehmoment und Winkelbeschleunigung',
         blocks: [
             { type: 'text', html: p6.accelText1a },
             { type: 'image', src: 'assets/images/p6_acceleration/kraefte.svg', alt: 'Kräfte an Masse und Rad in Teil B', caption: p6.accelText1b },
@@ -226,7 +226,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     },
     {
         route: '/learning/p6-acceleration', page: 2,
-        title: '[5] Teil B: Winkelbeschleunigung', subtitle: 'Der Papierstreifen',
+        title: '[5] Winkelbeschleunigung', subtitle: 'Der Papierstreifen',
         blocks: [
             { type: 'text', html: p6.accelText2a },
             { type: 'text', html: p6.accelText2b },
@@ -238,7 +238,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     },
     {
         route: '/learning/p6-acceleration', page: 3,
-        title: '[5] Teil B: Winkelbeschleunigung', subtitle: 'Das Rad als Pendel',
+        title: '[5] Winkelbeschleunigung', subtitle: 'Das Rad als Pendel',
         blocks: [
             { type: 'text', html: p6.accelText3a },
             { type: 'text', html: p6.accelText3b },
@@ -271,7 +271,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     // ── Vertiefung ────────────────────────────────────────────────────────
     {
         route: '/learning/p8-outlook', page: 1,
-        title: 'Vom Ellipsoid zum Kreisel', subtitle: 'Drehimpuls und Winkelgeschwindigkeit',
+        title: 'Vertiefung: Der Kreisel', subtitle: 'Drehimpuls und Winkelgeschwindigkeit',
         blocks: [
             { type: 'text', html: p8.outlookText1a },
             { type: 'image', src: 'assets/images/p8_outlook/tangentialebene.svg', alt: 'Schnitt durch das Ellipsoid mit Drehachse, Tangentialebene und L', caption: p8.outlookText1d },
@@ -283,7 +283,7 @@ export const PAGE_REGISTRY: PageDefinition[] = [
     },
     {
         route: '/learning/p8-outlook', page: 2,
-        title: 'Vom Ellipsoid zum Kreisel', subtitle: 'Das Rad des Kreisels',
+        title: 'Vertiefung: Der Kreisel', subtitle: 'Das Rad des Kreisels',
         blocks: [
             { type: 'text', html: p8.outlookText2a },
             { type: 'question', questionId: 'p8-outlook-3-rad' },
